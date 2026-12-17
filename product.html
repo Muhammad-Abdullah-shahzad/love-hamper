@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product — Love Hampers Boutique</title>
+<meta name="description" content="Eternal rose bouquets, personalised chocolate bouquets and hand-poured candles, handmade to order in the UK.">
+<link rel="preconnect" href="https://static.wixstatic.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-solid-nav>
+
+<!-- ================= PILL NAVBAR ================= -->
+<div class="navwrap">
+  <header class="pill">
+    <a class="mark" href="index.html" aria-label="Love Hampers Boutique, home">
+      <span class="w1">LOVE</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="ul" href="index.html#collection" data-goto="0">Bouquets</a>
+      <a class="ul" href="index.html#collection" data-goto="1">Candles</a>
+      <a class="ul" href="index.html#collection" data-goto="2">Hampers</a>
+      <a class="ul" href="create.html">Create your own</a>
+    </nav>
+    <div class="tools">
+      <button class="hide-s" aria-label="Search"><svg class="ico" viewBox="0 0 18 18"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l4.5 4.5"/></svg></button>
+      <button class="hide-s" aria-label="Account"><svg class="ico" viewBox="0 0 18 18"><circle cx="9" cy="6" r="3.5"/><path d="M2.5 16.5c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5"/></svg></button>
+      <button class="cart" aria-label="Basket, 0 items" id="cartBtn"><svg class="ico" viewBox="0 0 18 18"><path d="M3 6h12l-1 10.5H4L3 6z"/><path d="M6.5 6V4.5a2.5 2.5 0 015 0V6"/></svg><b id="cartN">0</b></button>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg class="ico" viewBox="0 0 18 18"><path d="M2 5h14M2 9h14M2 13h14"/></svg></button>
+    </div>
+    <div class="menu" id="menu">
+      <a href="index.html#collection" data-goto="0">Bouquets</a>
+      <a href="index.html#collection" data-goto="1">Candles</a>
+      <a href="index.html#collection" data-goto="2">Hampers</a>
+      <a href="create.html">Create your own</a>
+    </div>
+  </header>
+</div>
+
+<main>
+<section class="pdp">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a id="crumbCat" href="index.html#collection">Bouquets</a><span>/</span><span aria-current="page" id="crumbName"></span></nav>
+    <div class="pg">
+      <!-- gallery -->
+      <div class="gallery" data-r>
+        <div class="thumbs" id="thumbs" aria-label="Product photos"></div>
+        <div class="rail" aria-hidden="true"><span id="railBar"></span></div>
+        <div class="stage">
+          <img id="mainImg" alt="" fetchpriority="high">
+          <button class="nav-btn prev" id="prev" aria-label="Previous photo"><svg viewBox="0 0 18 18"><path d="M11 3L5 9l6 6"/></svg></button>
+          <button class="nav-btn next" id="next" aria-label="Next photo"><svg viewBox="0 0 18 18"><path d="M7 3l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+
+      <!-- buy box -->
+      <div class="info">
+        <h1 id="name" data-r></h1>
+        <p class="sub" id="sub" data-r style="--i:1"></p>
+        <div class="price" id="price" data-r style="--i:2"></div>
+
+        <div class="opt-g" id="colourGroup" data-r style="--i:3" hidden>
+          <div class="optl">Rose colour: <span id="colourV">Pink</span></div>
+          <div class="swatches" id="colours">
+            <button aria-pressed="true" aria-label="Pink" data-n="Pink" style="--c:#f2b8c6"><i></i></button>
+            <button aria-pressed="false" aria-label="White" data-n="White" style="--c:#ffffff"><i></i></button>
+            <button aria-pressed="false" aria-label="Red" data-n="Red" style="--c:#b3122e"><i></i></button>
+            <button aria-pressed="false" aria-label="Black" data-n="Black" style="--c:#1c1c1c"><i></i></button>
+          </div>
+        </div>
+
+        <div class="opt-g" data-r style="--i:4">
+          <label class="optl" for="tag">Gift tag name <span>(optional)</span></label>
+          <div class="input"><input id="tag" maxlength="20" placeholder="e.g. Amelia" autocomplete="off"><small id="tagN">0/20</small></div>
+        </div>
+
+        <div class="buy" data-r style="--i:5">
+          <button class="add-lg" id="addMain"><svg class="bag" viewBox="0 0 18 18"><path d="M3 6h12l-1 10.5H4L3 6z"/><path d="M6.5 6V4.5a2.5 2.5 0 015 0V6"/></svg><svg class="ok" viewBox="0 0 14 14"><path d="M2 7.5l3.2 3L12 3.5"/></svg><span class="t">Add to bag</span></button>
+        </div>
+
+        <div class="notes" data-r style="--i:6">
+          <div><svg viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span><b>Made to order.</b> Delivered anywhere in the UK.</span></div>
+          <div><svg viewBox="0 0 24 24"><path d="M3 12l9-9h8v8l-9 9z"/><circle cx="16" cy="8" r="1.5"/></svg><span>Personalised gift tag included.</span></div>
+        </div>
+
+        <details class="acc"><summary>Product details <i></i></summary><div class="acc-c" id="desc"></div></details>
+        <details class="acc"><summary>Delivery <i></i></summary><div class="acc-c">Every gift is made after you order, then packed and sent anywhere in the UK. Need it for a set date? Email <a href="mailto:lovehampersboutique@hotmail.com">lovehampersboutique@hotmail.com</a> before ordering and we'll confirm.</div></details>
+        <details class="acc"><summary>Bespoke requests <i></i></summary><div class="acc-c">Want a different colour, size or message? Email <a href="mailto:lovehampersboutique@hotmail.com">lovehampersboutique@hotmail.com</a> with what you have in mind.</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="related" aria-labelledby="relH">
+  <div class="wrap">
+    <h2 id="relH" data-r>You may also like</h2>
+    <div class="pgrid" id="related"></div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <svg class="wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#A70A3F" d="M0,95 C200,55 380,25 560,25 C760,25 900,85 1110,100 C1250,110 1360,95 1440,140 L1440,161 L0,161 Z"/>
+  </svg>
+  <div class="fbody">
+    <div class="wrap">
+      <div class="fgrid">
+        <div class="fbrand"><a class="mark" href="index.html"><span class="w1">LOVE</span><span class="w2">HAMPERS BOUTIQUE</span></a></div>
+        <div><h4>Shop</h4><ul><li><a href="shop.html">All gifts</a></li><li><a href="index.html#collection" data-goto="0">Bouquets</a></li><li><a href="index.html#collection" data-goto="1">Candles</a></li><li><a href="index.html#collection" data-goto="2">Hampers</a></li><li><a href="create.html">Create your own</a></li></ul></div>
+        <div><h4>Help</h4><ul><li><a href="mailto:lovehampersboutique@hotmail.com">Contact us</a></li><li><a href="mailto:lovehampersboutique@hotmail.com">Bespoke orders</a></li><li><a href="#">Delivery</a></li><li><a href="#">FAQs</a></li></ul></div>
+        <div><h4>More</h4><ul><li><a href="#">Terms of service</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Shipping and returns</a></li></ul></div>
+        <div><h4>Social</h4><ul><li><a href="https://www.tiktok.com/@lovehampersboutique">TikTok</a></li><li><a href="https://facebook.com/profile.php?id=100083153177814">Facebook</a></li></ul></div>
+        <div class="fnews">
+          <h4>Stay in the know</h4>
+          <form class="form news" id="news" novalidate>
+            <div class="field"><input id="em" type="email" placeholder=" " autocomplete="email"><label for="em">Enter email</label></div>
+            <button class="send" type="submit" aria-label="Join the list"><svg class="go" viewBox="0 0 22 22"><path d="M3 11h15M13 6l5 5-5 5"/></svg><svg class="ok" viewBox="0 0 14 14"><path d="M2 7.5l3.2 3L12 3.5"/></svg></button>
+          </form>
+          <div class="msg" id="msg" role="status" aria-live="polite"></div>
+          <div class="region"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5"/><path d="M1.5 10h17M10 1.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5M10 1.5C7.6 3.8 6.4 6.6 6.4 10s1.2 6.2 3.6 8.5"/></svg>United Kingdom · GBP £</div>
+        </div>
+      </div>
+      <p class="copy-r">© 2026 Love Hampers Boutique</p>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script>
+(() => {
+const { RM, addToCart, watch, card } = window.LH;
+const slug = new URLSearchParams(location.search).get('id');
+const { k, i, p } = findProduct(slug) || {k:0, i:0, p:P[0][0]};
+
+/* fill in product */
+const sub = k === 1 ? 'Hand-poured scented candle'
+          : k === 2 ? 'Gift hamper'
+          : /chocolate|ferrero|raffaello/i.test(p[1]) ? 'Chocolate bouquet' : 'Scented eternal rose bouquet';
+document.title = `${p[1]} — Love Hampers Boutique`;
+document.getElementById('name').textContent = p[1];
+document.getElementById('sub').textContent = sub;
+document.getElementById('crumbName').textContent = p[1];
+document.getElementById('crumbCat').textContent = CATS[k];
+document.getElementById('price').textContent = '£' + p[2].toFixed(2);
+document.getElementById('desc').textContent = DESC[p[3]] || 'Handmade to order.';
+
+/* gallery */
+const photos = [p[0], ...(GALLERY[p[3]] || [])];
+const main = document.getElementById('mainImg'), thumbs = document.getElementById('thumbs'), bar = document.getElementById('railBar');
+thumbs.innerHTML = photos.map((id,n) => `<button aria-label="Photo ${n+1} of ${photos.length}" aria-current="${n===0}"><img alt="" src="${img(id,200,250)}"></button>`).join('');
+bar.style.setProperty('--h', (100 / photos.length) + '%');
+let cur = 0;
+main.src = img(photos[0], 1000, 1250); main.alt = p[1];
+function show(n){
+  n = (n + photos.length) % photos.length; if(n === cur) return;
+  thumbs.children[cur].setAttribute('aria-current', false); thumbs.children[n].setAttribute('aria-current', true);
+  cur = n;
+  bar.style.setProperty('--y', (n * 100) + '%');
+  const src = img(photos[n], 1000, 1250), token = n;
+  main.classList.add('fade');
+  const loaded = new Promise(res => { const im = new Image(); im.onload = im.onerror = res; im.src = src; });
+  const faded = new Promise(res => setTimeout(res, RM ? 0 : 180));
+  Promise.all([loaded, faded]).then(() => {
+    if(token !== cur) return;
+    main.src = src; main.alt = `${p[1]}, photo ${n+1}`;
+    requestAnimationFrame(() => main.classList.remove('fade'));
+  });
+}
+thumbs.addEventListener('click', e => { const b = e.target.closest('button'); if(b) show([...thumbs.children].indexOf(b)); });
+document.getElementById('prev').addEventListener('click', () => show(cur - 1));
+document.getElementById('next').addEventListener('click', () => show(cur + 1));
+document.addEventListener('keydown', e => { if(e.target.matches('input')) return; if(e.key === 'ArrowLeft') show(cur - 1); if(e.key === 'ArrowRight') show(cur + 1); });
+if(photos.length < 2){
+  ['prev','next'].forEach(id => document.getElementById(id).hidden = true);
+  thumbs.hidden = true; document.querySelector('.rail').hidden = true;
+  document.querySelector('.gallery').style.gridTemplateColumns = '1fr';
+}
+
+/* options */
+if(ROSE_COLOURS.includes(p[3])){
+  document.getElementById('colourGroup').hidden = false;
+  const cs = document.getElementById('colours'), cv = document.getElementById('colourV');
+  cs.addEventListener('click', e => { const b = e.target.closest('button'); if(!b) return; [...cs.children].forEach(x => x.setAttribute('aria-pressed', x === b)); cv.textContent = b.dataset.n; });
+}
+const tag = document.getElementById('tag'), tagN = document.getElementById('tagN');
+tag.addEventListener('input', () => tagN.textContent = `${tag.value.length}/20`);
+document.getElementById('addMain').addEventListener('click', e => {
+  const colour = document.getElementById('colourGroup').hidden ? '' : `Roses: ${document.getElementById('colourV').textContent}`;
+  const name = tag.value.trim() ? `Gift tag: ${tag.value.trim()}` : '';
+  addToCart(e.currentTarget, LH.item(p, [colour, name]));
+});
+
+/* related: same category first, then the rest */
+const rel = [...P[k].filter((_,n) => n !== i), ...P.flatMap((c,kk) => kk === k ? [] : c)].slice(0, 5);
+document.getElementById('related').innerHTML = rel.map((q,n) => card(q, n, 0, false)).join('');
+
+watch(document);
+})();
+</script>
+</body>
+</html>

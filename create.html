@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create your own chocolate bouquet — Love Hampers Boutique</title>
+<meta name="description" content="Eternal rose bouquets, personalised chocolate bouquets and hand-poured candles, handmade to order in the UK.">
+<link rel="preconnect" href="https://static.wixstatic.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-solid-nav>
+
+<!-- ================= PILL NAVBAR ================= -->
+<div class="navwrap">
+  <header class="pill">
+    <a class="mark" href="index.html" aria-label="Love Hampers Boutique, home">
+      <span class="w1">LOVE</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="ul" href="index.html#collection" data-goto="0">Bouquets</a>
+      <a class="ul" href="index.html#collection" data-goto="1">Candles</a>
+      <a class="ul" href="index.html#collection" data-goto="2">Hampers</a>
+      <a class="ul" href="create.html">Create your own</a>
+    </nav>
+    <div class="tools">
+      <button class="hide-s" aria-label="Search"><svg class="ico" viewBox="0 0 18 18"><circle cx="8" cy="8" r="5.5"/><path d="M12 12l4.5 4.5"/></svg></button>
+      <button class="hide-s" aria-label="Account"><svg class="ico" viewBox="0 0 18 18"><circle cx="9" cy="6" r="3.5"/><path d="M2.5 16.5c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5"/></svg></button>
+      <button class="cart" aria-label="Basket, 0 items" id="cartBtn"><svg class="ico" viewBox="0 0 18 18"><path d="M3 6h12l-1 10.5H4L3 6z"/><path d="M6.5 6V4.5a2.5 2.5 0 015 0V6"/></svg><b id="cartN">0</b></button>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg class="ico" viewBox="0 0 18 18"><path d="M2 5h14M2 9h14M2 13h14"/></svg></button>
+    </div>
+    <div class="menu" id="menu">
+      <a href="index.html#collection" data-goto="0">Bouquets</a>
+      <a href="index.html#collection" data-goto="1">Candles</a>
+      <a href="index.html#collection" data-goto="2">Hampers</a>
+      <a href="create.html">Create your own</a>
+    </div>
+  </header>
+</div>
+
+<main>
+<section class="pdp cyo">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span aria-current="page">Create your own</span></nav>
+    <div class="pg">
+      <!-- gallery -->
+      <div class="gallery" data-r>
+        <div class="thumbs" id="thumbs" aria-label="Bouquet photos"></div>
+        <div class="rail" aria-hidden="true"><span id="railBar"></span></div>
+        <div class="stage">
+          <img id="mainImg" alt="" fetchpriority="high">
+          <button class="nav-btn prev" id="prev" aria-label="Previous photo"><svg viewBox="0 0 18 18"><path d="M11 3L5 9l6 6"/></svg></button>
+          <button class="nav-btn next" id="next" aria-label="Next photo"><svg viewBox="0 0 18 18"><path d="M7 3l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+
+      <!-- builder -->
+      <form class="info" id="builder" novalidate>
+        <h1 data-r>Create your own chocolate bouquet</h1>
+        <p class="sub" data-r style="--i:1">Chocolates and roses, tied with a bow, a charm and your gift tag</p>
+        <div class="price" data-r style="--i:2">£40.00</div>
+
+        <fieldset class="step" data-r style="--i:3">
+          <legend class="optl"><b>1</b>Size: <span data-v="size">Medium</span></legend>
+          <div class="chips" data-k="size">
+            <button type="button" aria-pressed="false" data-n="Small">Small<small>20 chocolates</small></button>
+            <button type="button" aria-pressed="true" data-n="Medium">Medium<small>34 chocolates</small></button>
+            <button type="button" aria-pressed="false" data-n="Large">Large<small>50 chocolates</small></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="step" data-r style="--i:4">
+          <legend class="optl"><b>2</b>Chocolate: <span data-v="choc">Ferrero</span></legend>
+          <div class="chips wrapx" data-k="choc">
+            <button type="button" aria-pressed="true" data-n="Ferrero">Ferrero</button>
+            <button type="button" aria-pressed="false" data-n="Lindt">Lindt</button>
+            <button type="button" aria-pressed="false" data-n="Raffaello">Raffaello</button>
+            <button type="button" aria-pressed="false" data-n="Lindt &amp; Raffaello">Lindt &amp; Raffaello</button>
+            <button type="button" aria-pressed="false" data-n="Lindt &amp; Ferrero">Lindt &amp; Ferrero</button>
+            <button type="button" aria-pressed="false" data-n="Ferrero &amp; Raffaello">Ferrero &amp; Raffaello</button>
+            <button type="button" aria-pressed="false" data-n="Something else">Something else</button>
+          </div>
+          <p class="hint" id="bespokeHint" hidden>Tell us what you'd like in the message box below.</p>
+        </fieldset>
+
+        <fieldset class="step" data-r style="--i:5">
+          <legend class="optl"><b>3</b>Roses: <span data-v="rose">Pink</span></legend>
+          <div class="swatches" data-k="rose">
+            <button type="button" aria-pressed="false" aria-label="Red" data-n="Red" style="--c:#b3122e"><i></i></button>
+            <button type="button" aria-pressed="true" aria-label="Pink" data-n="Pink" style="--c:#f2b8c6"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="Purple" data-n="Purple" style="--c:#6b2a7a"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="White" data-n="White" style="--c:#ffffff"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="Ivory" data-n="Ivory" style="--c:#f6efdc"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="Blue" data-n="Blue" style="--c:#3a5bb8"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="Black" data-n="Black" style="--c:#1c1c1c"><i></i></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="step" data-r style="--i:6">
+          <legend class="optl"><b>4</b>Wrap: <span data-v="wrap">White</span></legend>
+          <div class="swatches" data-k="wrap">
+            <button type="button" aria-pressed="true" aria-label="White" data-n="White" style="--c:#ffffff"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="Pink" data-n="Pink" style="--c:#f2b8c6"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="Blue" data-n="Blue" style="--c:#3a5bb8"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="Red" data-n="Red" style="--c:#b3122e"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="Black" data-n="Black" style="--c:#1c1c1c"><i></i></button>
+            <button type="button" aria-pressed="false" aria-label="Purple" data-n="Purple" style="--c:#6b2a7a"><i></i></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="step" data-r style="--i:7">
+          <legend class="optl"><b>5</b><label for="note">Gift message <span>(optional)</span></label></legend>
+          <div class="area"><textarea id="note" maxlength="500" rows="4" placeholder="Happy birthday, Amelia. Love, Sam"></textarea><small id="noteN">0/500</small></div>
+          <p class="err" id="noteErr" role="alert"></p>
+        </fieldset>
+
+        <div class="summary" data-r style="--i:8" aria-live="polite">
+          <span>Your bouquet</span>
+          <p id="summary">Medium, 34 Ferrero, pink roses, white wrap</p>
+        </div>
+
+        <div class="buy" data-r style="--i:9">
+          <button type="submit" class="add-lg" id="addMain"><svg class="bag" viewBox="0 0 18 18"><path d="M3 6h12l-1 10.5H4L3 6z"/><path d="M6.5 6V4.5a2.5 2.5 0 015 0V6"/></svg><svg class="ok" viewBox="0 0 14 14"><path d="M2 7.5l3.2 3L12 3.5"/></svg><span class="t">Add to bag</span></button>
+        </div>
+
+        <div class="notes" data-r style="--i:10">
+          <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>1 to 2 days to make,</b> then 3 to 5 days standard delivery.</span></div>
+          <div><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17v.5"/></svg><span>Contains nuts.</span></div>
+        </div>
+
+        <details class="acc"><summary>What's included <i></i></summary><div class="acc-c">20, 34 or 50 chocolates arranged with roses in the colour you pick, wrapped and tied with a shiny bow, a charm pendant and a personalised gift tag or message card. When demand is high we may use a close match for the rose, wrap or bow colour.</div></details>
+        <details class="acc"><summary>Good for <i></i></summary><div class="acc-c">Birthdays, anniversaries, weddings and wedding thank-yous, new babies, new homes, thank-yous, leaving and retirement gifts, Valentine's Day, Easter, Christmas, Eid, Diwali and Hanukkah. Something else? We'll make it for that too.</div></details>
+        <details class="acc"><summary>Bespoke requests <i></i></summary><div class="acc-c">Want a size, chocolate or colour that isn't listed? Email <a href="mailto:lovehampersboutique@hotmail.com">lovehampersboutique@hotmail.com</a> and we'll work it out with you.</div></details>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="related" aria-labelledby="relH">
+  <div class="wrap">
+    <h2 id="relH" data-r>Or pick a ready-made one</h2>
+    <div class="pgrid four" id="related"></div>
+  </div>
+</section>
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot">
+  <svg class="wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#A70A3F" d="M0,95 C200,55 380,25 560,25 C760,25 900,85 1110,100 C1250,110 1360,95 1440,140 L1440,161 L0,161 Z"/>
+  </svg>
+  <div class="fbody">
+    <div class="wrap">
+      <div class="fgrid">
+        <div class="fbrand"><a class="mark" href="index.html"><span class="w1">LOVE</span><span class="w2">HAMPERS BOUTIQUE</span></a></div>
+        <div><h4>Shop</h4><ul><li><a href="shop.html">All gifts</a></li><li><a href="index.html#collection" data-goto="0">Bouquets</a></li><li><a href="index.html#collection" data-goto="1">Candles</a></li><li><a href="index.html#collection" data-goto="2">Hampers</a></li><li><a href="create.html">Create your own</a></li></ul></div>
+        <div><h4>Help</h4><ul><li><a href="mailto:lovehampersboutique@hotmail.com">Contact us</a></li><li><a href="mailto:lovehampersboutique@hotmail.com">Bespoke orders</a></li><li><a href="#">Delivery</a></li><li><a href="#">FAQs</a></li></ul></div>
+        <div><h4>More</h4><ul><li><a href="#">Terms of service</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Shipping and returns</a></li></ul></div>
+        <div><h4>Social</h4><ul><li><a href="https://www.tiktok.com/@lovehampersboutique">TikTok</a></li><li><a href="https://facebook.com/profile.php?id=100083153177814">Facebook</a></li></ul></div>
+        <div class="fnews">
+          <h4>Stay in the know</h4>
+          <form class="form news" id="news" novalidate>
+            <div class="field"><input id="em" type="email" placeholder=" " autocomplete="email"><label for="em">Enter email</label></div>
+            <button class="send" type="submit" aria-label="Join the list"><svg class="go" viewBox="0 0 22 22"><path d="M3 11h15M13 6l5 5-5 5"/></svg><svg class="ok" viewBox="0 0 14 14"><path d="M2 7.5l3.2 3L12 3.5"/></svg></button>
+          </form>
+          <div class="msg" id="msg" role="status" aria-live="polite"></div>
+          <div class="region"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5"/><path d="M1.5 10h17M10 1.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5M10 1.5C7.6 3.8 6.4 6.6 6.4 10s1.2 6.2 3.6 8.5"/></svg>United Kingdom · GBP £</div>
+        </div>
+      </div>
+      <p class="copy-r">© 2026 Love Hampers Boutique</p>
+    </div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script>
+(() => {
+const { RM, addToCart, watch, card } = window.LH;
+
+/* gallery: their two create-your-own photos */
+const photos = ['1aafce_d1f1bf5ae27743aebd0c6e2fe1cdd724~mv2.jpg','1aafce_2464c3dedc4c4163bfe777cb5822119e~mv2.jpg'];
+const main = document.getElementById('mainImg'), thumbs = document.getElementById('thumbs'), bar = document.getElementById('railBar');
+thumbs.innerHTML = photos.map((id,n) => `<button type="button" aria-label="Photo ${n+1} of ${photos.length}" aria-current="${n===0}"><img alt="" src="${img(id,200,250)}"></button>`).join('');
+bar.style.setProperty('--h', (100 / photos.length) + '%');
+let cur = 0;
+main.src = img(photos[0], 1000, 1250); main.alt = 'Chocolate bouquet with roses';
+function show(n){
+  n = (n + photos.length) % photos.length; if(n === cur) return;
+  thumbs.children[cur].setAttribute('aria-current', false); thumbs.children[n].setAttribute('aria-current', true);
+  cur = n; bar.style.setProperty('--y', (n * 100) + '%');
+  const src = img(photos[n], 1000, 1250), token = n;
+  main.classList.add('fade');
+  const loaded = new Promise(res => { const im = new Image(); im.onload = im.onerror = res; im.src = src; });
+  const faded = new Promise(res => setTimeout(res, RM ? 0 : 180));
+  Promise.all([loaded, faded]).then(() => { if(token !== cur) return; main.src = src; main.alt = `Chocolate bouquet, photo ${n+1}`; requestAnimationFrame(() => main.classList.remove('fade')); });
+}
+thumbs.addEventListener('click', e => { const b = e.target.closest('button'); if(b) show([...thumbs.children].indexOf(b)); });
+document.getElementById('prev').addEventListener('click', () => show(cur - 1));
+document.getElementById('next').addEventListener('click', () => show(cur + 1));
+
+/* builder */
+const COUNT = { Small: 20, Medium: 34, Large: 50 };
+const pick = { size: 'Medium', choc: 'Ferrero', rose: 'Pink', wrap: 'White' };
+const note = document.getElementById('note'), noteN = document.getElementById('noteN'), err = document.getElementById('noteErr');
+const hint = document.getElementById('bespokeHint'), sum = document.getElementById('summary');
+function render(){
+  for(const k in pick) document.querySelector(`[data-v="${k}"]`).textContent = pick[k];
+  const bespoke = pick.choc === 'Something else';
+  hint.hidden = !bespoke;
+  const choc = bespoke ? 'chocolates of your choice' : `${COUNT[pick.size]} ${pick.choc}`;
+  sum.textContent = `${pick.size}, ${choc}, ${pick.rose.toLowerCase()} roses, ${pick.wrap.toLowerCase()} wrap`;
+}
+document.querySelectorAll('[data-k]').forEach(g => g.addEventListener('click', e => {
+  const b = e.target.closest('button'); if(!b) return;
+  [...g.children].forEach(x => x.setAttribute('aria-pressed', x === b));
+  pick[g.dataset.k] = b.dataset.n; render();
+  if(g.dataset.k === 'choc' && err.textContent && pick.choc !== 'Something else') { err.textContent = ''; note.removeAttribute('aria-invalid'); }
+}));
+note.addEventListener('input', () => {
+  noteN.textContent = `${note.value.length}/500`;
+  if(note.value.trim()) { err.textContent = ''; note.removeAttribute('aria-invalid'); }
+});
+document.getElementById('builder').addEventListener('submit', e => {
+  e.preventDefault();
+  if(pick.choc === 'Something else' && !note.value.trim()){
+    err.textContent = 'You picked "Something else", so tell us which chocolates you\'d like in the message box.';
+    note.setAttribute('aria-invalid', 'true'); note.focus(); return;
+  }
+  addToCart(document.getElementById('addMain'), { id: 'create-your-own', name: 'Create your own chocolate bouquet', price: 40, img: photos[0],
+    opts: [sum.textContent.charAt(0).toUpperCase() + sum.textContent.slice(1), note.value.trim() ? `Message: ${note.value.trim()}` : ''].filter(Boolean) });
+});
+render();
+
+/* ready-made chocolate bouquets */
+const rel = ROSE_COLOURS.map(s => findProduct(s)).filter(Boolean).map(r => r.p);
+document.getElementById('related').innerHTML = rel.map((q,n) => card(q, n, 0, false)).join('');
+watch(document);
+})();
+</script>
+</body>
+</html>
